@@ -1,0 +1,6 @@
+{
+  "name": "سامانه مدیریت مالی پروژه ها",
+  "description": "سامانه هوشمند و پیشرفته مدیریت مالی، درآمدها، هزینه‌ها، قراردادها و تقسیم سود پروژه‌ها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

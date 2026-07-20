@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-feature-settings: "ss01", "ss02";
+  }
+}
+
+/* Custom scrollbars for a highly polished feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media print {
+  /* Hide sidebar, charts and form elements during printing */
+  #sidebar-root, #reports-header, #reports-filter-panel, #projects-comparison-chart-card, form, button, nav, .flex-none, aside {
+    display: none !important;
+  }
+  
+  body, html, #application-layout, main, #main-content-panel {
+    background: white !important;
+    color: black !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    max-height: none !important;
+  }
+
+  /* Ensure detail sheets stack cleanly during printing */
+  .grid {
+    display: block !important;
+  }
+
+  .recharts-responsive-container, svg, .recharts-wrapper {
+    display: none !important;
+  }
+
+  .bg-white {
+    background: white !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+
+  .text-emerald-600, .text-emerald-400 {
+    color: #047857 !important;
+  }
+
+  .text-rose-600, .text-rose-500 {
+    color: #be123c !important;
+  }
+
+  .text-slate-900 {
+    color: #0f172a !important;
+  }
+
+  tr, td, th, table {
+    page-break-inside: avoid !important;
+  }
+}

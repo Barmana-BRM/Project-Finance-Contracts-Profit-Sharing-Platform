@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+<title id="title">Project Finance, Contracts &amp; Profit-Sharing Platform</title><desc id="desc">Project cover</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#166534"/><stop offset="1" stop-color="#0F172A"/></linearGradient><radialGradient id="r"><stop stop-color="#FBBF24" stop-opacity=".45"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient></defs>
+<rect width="1400" height="520" rx="32" fill="url(#g)"/><circle cx="1170" cy="110" r="260" fill="url(#r)"/><circle cx="1270" cy="420" r="190" fill="url(#r)" opacity=".6"/>
+<g opacity=".12" stroke="#fff" fill="none"><path d="M0 390C250 270 430 520 700 360s430-70 700-180" stroke-width="2"/><path d="M0 430C280 310 430 560 760 390s420-60 640-170"/></g>
+<g transform="translate(100 88)"><rect width="112" height="112" rx="28" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".25"/><g transform="translate(28 28) scale(2.33)" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 19V5h16v14H4Zm4-3v-4m4 4V8m4 8v-6"/></g></g>
+<text x="100" y="265" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="800" font-size="54">Project Finance, Contracts &amp; Profit-Sharing Platform</text>
+<text x="100" y="330" fill="#fff" fill-opacity=".88" font-family="Tahoma,Arial,sans-serif" font-weight="700" font-size="28" direction="rtl" unicode-bidi="bidi-override">سامانه مدیریت مالی، قراردادها و تقسیم سود پروژه‌ها</text>
+<text x="100" y="380" fill="#fff" fill-opacity=".72" font-family="Tahoma,Arial,sans-serif" font-size="25" direction="rtl" unicode-bidi="bidi-override">منصة إدارة مالية المشاريع والعقود وتقاسم الأرباح</text>
+<g transform="translate(100 430)"><rect width="220" height="44" rx="22" fill="#fff" fill-opacity=".12"/><text x="110" y="29" text-anchor="middle" fill="#fff" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="700">COMPANY PORTFOLIO</text></g>
+</svg>
